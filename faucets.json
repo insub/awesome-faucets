@@ -101,6 +101,32 @@
       "lastChecked": "2026-12-10"
     },
     {
+      "id": "faucets-dev",
+      "name": "faucets.dev",
+      "provider": "faucets.dev",
+      "url": "https://faucets.dev/",
+      "chains": [
+        "sepolia",
+        "hoodi",
+        "base-sepolia",
+        "arbitrum-sepolia",
+        "optimism-sepolia",
+        "polygon-amoy",
+        "bsc-testnet"
+      ],
+      "token": "Native",
+      "dailyAmount": "0.3 token free / custom bulk",
+      "cooldown": "24h (free) / none (paid)",
+      "requiresLogin": false,
+      "requiresMainnetBalance": true,
+      "mainnetBalanceDetail": "0.001 ETH mainnet check for free claims; none for paid bulk orders",
+      "pricing": "freemium",
+      "supportsBulk": true,
+      "notes": "No-signup daily faucet across 7 EVM testnets plus paid bulk delivery (32+ Hoodi ETH or up to 1,000 wallets in one tx). Disclosure: maintained by the curator of this repo.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
       "id": "google-cloud-sepolia",
       "name": "Google Cloud Web3 Sepolia Faucet",
       "provider": "Google Cloud",
@@ -341,32 +367,6 @@
       "pricing": "free",
       "supportsBulk": false,
       "notes": "Official public stablecoin faucet for testing ERC-20 / SPL USDC flows (does not dispense native gas).",
-      "status": "up",
-      "lastChecked": "2026-12-10"
-    },
-    {
-      "id": "faucets-dev",
-      "name": "faucets.dev",
-      "provider": "faucets.dev",
-      "url": "https://faucets.dev/",
-      "chains": [
-        "sepolia",
-        "hoodi",
-        "base-sepolia",
-        "arbitrum-sepolia",
-        "optimism-sepolia",
-        "polygon-amoy",
-        "bsc-testnet"
-      ],
-      "token": "Native",
-      "dailyAmount": "0.3 token free / custom bulk",
-      "cooldown": "24h (free) / none (paid)",
-      "requiresLogin": false,
-      "requiresMainnetBalance": true,
-      "mainnetBalanceDetail": "0.001 ETH mainnet check for free claims; none for paid bulk orders",
-      "pricing": "freemium",
-      "supportsBulk": true,
-      "notes": "No-signup daily faucet across 7 EVM testnets plus paid bulk delivery (32+ Hoodi ETH or up to 1,000 wallets in one tx). Disclosure: maintained by the curator of this repo.",
       "status": "up",
       "lastChecked": "2026-12-10"
     }
