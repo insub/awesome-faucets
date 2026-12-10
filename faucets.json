@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-10",
+  "chains": [
+    {
+      "id": "sepolia",
+      "name": "Ethereum Sepolia",
+      "chainId": 11155111,
+      "token": "ETH",
+      "ecosystem": "EVM"
+    },
+    {
+      "id": "hoodi",
+      "name": "Ethereum Hoodi",
+      "chainId": 560048,
+      "token": "ETH",
+      "ecosystem": "EVM"
+    },
+    {
+      "id": "base-sepolia",
+      "name": "Base Sepolia",
+      "chainId": 84532,
+      "token": "ETH",
+      "ecosystem": "EVM"
+    },
+    {
+      "id": "arbitrum-sepolia",
+      "name": "Arbitrum Sepolia",
+      "chainId": 421614,
+      "token": "ETH",
+      "ecosystem": "EVM"
+    },
+    {
+      "id": "optimism-sepolia",
+      "name": "OP Sepolia",
+      "chainId": 11155420,
+      "token": "ETH",
+      "ecosystem": "EVM"
+    },
+    {
+      "id": "polygon-amoy",
+      "name": "Polygon Amoy",
+      "chainId": 80002,
+      "token": "POL",
+      "ecosystem": "EVM"
+    },
+    {
+      "id": "bsc-testnet",
+      "name": "BNB Smart Chain Testnet",
+      "chainId": 97,
+      "token": "tBNB",
+      "ecosystem": "EVM"
+    },
+    {
+      "id": "solana-devnet",
+      "name": "Solana Devnet",
+      "chainId": null,
+      "token": "SOL",
+      "ecosystem": "Solana"
+    }
+  ],
+  "faucets": [
+    {
+      "id": "pk910-sepolia",
+      "name": "Sepolia PoW Faucet",
+      "provider": "pk910",
+      "url": "https://sepolia-faucet.pk910.de/",
+      "chains": [
+        "sepolia"
+      ],
+      "token": "ETH",
+      "dailyAmount": "0.05–2.5 ETH (PoW)",
+      "cooldown": "24h",
+      "requiresLogin": false,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "None (browser PoW mining)",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Mine Sepolia ETH directly in your browser. Best free option when wallets have zero mainnet ETH.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "pk910-hoodi",
+      "name": "Hoodi PoW Faucet",
+      "provider": "pk910",
+      "url": "https://hoodi-faucet.pk910.de/",
+      "chains": [
+        "hoodi"
+      ],
+      "token": "ETH",
+      "dailyAmount": "Varies (PoW)",
+      "cooldown": "24h",
+      "requiresLogin": false,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "None (browser PoW mining)",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Community proof-of-work faucet for Ethereum Hoodi validator and staking tests.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "google-cloud-sepolia",
+      "name": "Google Cloud Web3 Sepolia Faucet",
+      "provider": "Google Cloud",
+      "url": "https://cloud.google.com/application/web3/faucet/ethereum/sepolia",
+      "chains": [
+        "sepolia"
+      ],
+      "token": "ETH",
+      "dailyAmount": "0.05 ETH",
+      "cooldown": "24h",
+      "requiresLogin": true,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "None (Google account required)",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Reliable daily Sepolia drip with no Ethereum mainnet balance requirement.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "google-cloud-hoodi",
+      "name": "Google Cloud Web3 Hoodi Faucet",
+      "provider": "Google Cloud",
+      "url": "https://cloud.google.com/application/web3/faucet/ethereum/hoodi",
+      "chains": [
+        "hoodi"
+      ],
+      "token": "ETH",
+      "dailyAmount": "Up to 1 ETH",
+      "cooldown": "24h",
+      "requiresLogin": true,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "None (Google account required)",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Daily Hoodi ETH drip for contract calls and client testing.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "chainlink-faucets",
+      "name": "Chainlink Faucets",
+      "provider": "Chainlink",
+      "url": "https://faucets.chain.link/",
+      "chains": [
+        "sepolia",
+        "base-sepolia",
+        "arbitrum-sepolia",
+        "optimism-sepolia",
+        "polygon-amoy",
+        "bsc-testnet"
+      ],
+      "token": "Native + LINK",
+      "dailyAmount": "Varies by chain",
+      "cooldown": "24h",
+      "requiresLogin": false,
+      "requiresMainnetBalance": true,
+      "mainnetBalanceDetail": "Wallet connect; mainnet LINK/activity check on select chains",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Multi-chain native gas and test LINK faucet maintained by Chainlink.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "alchemy-faucets",
+      "name": "Alchemy Testnet Faucets",
+      "provider": "Alchemy",
+      "url": "https://www.alchemy.com/faucets",
+      "chains": [
+        "sepolia",
+        "base-sepolia",
+        "arbitrum-sepolia",
+        "optimism-sepolia",
+        "polygon-amoy",
+        "solana-devnet"
+      ],
+      "token": "Native",
+      "dailyAmount": "0.1–0.5 token",
+      "cooldown": "24h",
+      "requiresLogin": true,
+      "requiresMainnetBalance": true,
+      "mainnetBalanceDetail": "Alchemy login + 0.001 ETH mainnet balance on EVM chains",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "High-uptime multi-chain developer faucet portal.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "quicknode-faucet",
+      "name": "QuickNode Multi-Chain Faucet",
+      "provider": "QuickNode",
+      "url": "https://faucet.quicknode.com/",
+      "chains": [
+        "sepolia",
+        "hoodi",
+        "base-sepolia",
+        "arbitrum-sepolia",
+        "optimism-sepolia",
+        "polygon-amoy",
+        "bsc-testnet",
+        "solana-devnet"
+      ],
+      "token": "Native",
+      "dailyAmount": "Varies",
+      "cooldown": "12h",
+      "requiresLogin": false,
+      "requiresMainnetBalance": true,
+      "mainnetBalanceDetail": "Wallet connect + 0.001 ETH mainnet balance (optional X bonus)",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Broad multi-chain support across EVM testnets and Solana Devnet.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "cdp-base-sepolia",
+      "name": "Coinbase Developer Platform Faucet",
+      "provider": "Coinbase",
+      "url": "https://portal.cdp.coinbase.com/products/faucet",
+      "chains": [
+        "base-sepolia",
+        "sepolia"
+      ],
+      "token": "ETH, USDC",
+      "dailyAmount": "0.1 ETH",
+      "cooldown": "24h",
+      "requiresLogin": true,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "CDP account required",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Official Coinbase developer portal faucet for Base Sepolia ETH and test USDC.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "optimism-superchain-faucet",
+      "name": "Optimism Superchain Faucet",
+      "provider": "Optimism",
+      "url": "https://console.optimism.io/faucet",
+      "chains": [
+        "optimism-sepolia",
+        "base-sepolia"
+      ],
+      "token": "ETH",
+      "dailyAmount": "Up to 1 ETH",
+      "cooldown": "24h",
+      "requiresLogin": true,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "GitHub / on-chain identity check for larger drips",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Official Superchain testnet faucet covering OP Sepolia and Base Sepolia.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "polygon-faucet",
+      "name": "Polygon Official Faucet",
+      "provider": "Polygon",
+      "url": "https://faucet.polygon.technology/",
+      "chains": [
+        "polygon-amoy"
+      ],
+      "token": "POL",
+      "dailyAmount": "0.2 POL",
+      "cooldown": "24h",
+      "requiresLogin": true,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "Discord verification",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Official Polygon Amoy POL faucet.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "bnb-official-faucet",
+      "name": "BNB Chain Official Testnet Faucet",
+      "provider": "BNB Chain",
+      "url": "https://www.bnbchain.org/en/testnet-faucet",
+      "chains": [
+        "bsc-testnet"
+      ],
+      "token": "tBNB",
+      "dailyAmount": "0.3 tBNB",
+      "cooldown": "24h",
+      "requiresLogin": false,
+      "requiresMainnetBalance": true,
+      "mainnetBalanceDetail": "0.002 BNB on BNB Smart Chain mainnet",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Official BNB Smart Chain testnet faucet.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "solana-official-faucet",
+      "name": "Solana Official Devnet Faucet",
+      "provider": "Solana Foundation",
+      "url": "https://faucet.solana.com/",
+      "chains": [
+        "solana-devnet"
+      ],
+      "token": "SOL",
+      "dailyAmount": "Up to 5 SOL",
+      "cooldown": "8h",
+      "requiresLogin": false,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "None (optional GitHub login for higher limit)",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Official Solana web faucet for Devnet and Testnet SOL.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "circle-usdc-faucet",
+      "name": "Circle Testnet USDC Faucet",
+      "provider": "Circle",
+      "url": "https://faucet.circle.com/",
+      "chains": [
+        "sepolia",
+        "base-sepolia",
+        "arbitrum-sepolia",
+        "optimism-sepolia",
+        "polygon-amoy",
+        "solana-devnet"
+      ],
+      "token": "USDC",
+      "dailyAmount": "20 USDC / 2h",
+      "cooldown": "2h",
+      "requiresLogin": false,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "None",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Official public stablecoin faucet for testing ERC-20 / SPL USDC flows (does not dispense native gas).",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "id": "faucets-dev",
+      "name": "faucets.dev",
+      "provider": "faucets.dev",
+      "url": "https://faucets.dev/",
+      "chains": [
+        "sepolia",
+        "hoodi",
+        "base-sepolia",
+        "arbitrum-sepolia",
+        "optimism-sepolia",
+        "polygon-amoy",
+        "bsc-testnet"
+      ],
+      "token": "Native",
+      "dailyAmount": "0.3 token free / custom bulk",
+      "cooldown": "24h (free) / none (paid)",
+      "requiresLogin": false,
+      "requiresMainnetBalance": true,
+      "mainnetBalanceDetail": "0.001 ETH mainnet check for free claims; none for paid bulk orders",
+      "pricing": "freemium",
+      "supportsBulk": true,
+      "notes": "No-signup daily faucet across 7 EVM testnets plus paid bulk delivery (32+ Hoodi ETH or up to 1,000 wallets in one tx). Disclosure: maintained by the curator of this repo.",
+      "status": "up",
+      "lastChecked": "2026-12-10"
+    }
+  ]
+}

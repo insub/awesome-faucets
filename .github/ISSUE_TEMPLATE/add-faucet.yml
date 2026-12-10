@@ -1,0 +1,38 @@
+name: Add or Update a Faucet
+description: Suggest a working testnet faucet or report an outdated entry
+title: "[Faucet]: "
+labels: ["faucet"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Faucet Name & Provider
+      placeholder: "e.g. Sepolia PoW Faucet (pk910)"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Direct Faucet URL (no UTM parameters)
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: chains
+    attributes:
+      label: Supported Testnets & Token
+      placeholder: "e.g. Ethereum Sepolia (ETH), Base Sepolia (ETH)"
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Amount, Cooldown & Eligibility Requirements
+      description: "State login requirements, mainnet balance checks, and whether it is free or paid."
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes & Affiliation Disclosure
+      description: "If you maintain or work on this faucet, please disclose your affiliation."

@@ -1,0 +1,31 @@
+name: Daily Faucet Health Check
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check faucet URLs and render README
+        run: node scripts/check-and-render.mjs
+      - name: Commit updated status if changed
+        run: |
+          if git diff --quiet faucets.json README.md; then
+            echo "No changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add faucets.json README.md
+          git commit -m "chore: daily faucet status check ($(date -u +%Y-%m-%d))"
+          git push
