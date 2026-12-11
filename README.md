@@ -2,7 +2,7 @@
 
 A curated, daily-verified directory of active crypto testnet faucets across Ethereum Sepolia, Ethereum Hoodi, Base Sepolia, Arbitrum Sepolia, OP Sepolia, Polygon Amoy, BNB Smart Chain Testnet, and Solana Devnet.
 
-- **Last automated check**: `2026-12-10` (updated daily via GitHub Actions)
+- **Last automated check**: `2026-12-11` (updated daily via GitHub Actions)
 - **Interactive filter view**: [faucets.dev/directory](https://faucets.dev/directory) (filter by chain, no-login, no-mainnet-balance, and bulk support)
 - **Structured data**: [`faucets.json`](./faucets.json) (MIT licensed)
 

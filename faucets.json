@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "chains": [
     {
       "id": "sepolia",
@@ -78,7 +78,7 @@
       "supportsBulk": false,
       "notes": "Mine Sepolia ETH directly in your browser. Best free option when wallets have zero mainnet ETH.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "pk910-hoodi",
@@ -98,7 +98,7 @@
       "supportsBulk": false,
       "notes": "Community proof-of-work faucet for Ethereum Hoodi validator and staking tests.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "faucets-dev",
@@ -124,7 +124,7 @@
       "supportsBulk": true,
       "notes": "No-signup daily faucet across 7 EVM testnets plus paid bulk delivery (32+ Hoodi ETH or up to 1,000 wallets in one tx). Disclosure: maintained by the curator of this repo.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "google-cloud-sepolia",
@@ -144,7 +144,7 @@
       "supportsBulk": false,
       "notes": "Reliable daily Sepolia drip with no Ethereum mainnet balance requirement.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "google-cloud-hoodi",
@@ -164,7 +164,7 @@
       "supportsBulk": false,
       "notes": "Daily Hoodi ETH drip for contract calls and client testing.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "chainlink-faucets",
@@ -189,7 +189,7 @@
       "supportsBulk": false,
       "notes": "Multi-chain native gas and test LINK faucet maintained by Chainlink.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "alchemy-faucets",
@@ -214,7 +214,7 @@
       "supportsBulk": false,
       "notes": "High-uptime multi-chain developer faucet portal.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "quicknode-faucet",
@@ -241,7 +241,7 @@
       "supportsBulk": false,
       "notes": "Broad multi-chain support across EVM testnets and Solana Devnet.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "cdp-base-sepolia",
@@ -262,7 +262,7 @@
       "supportsBulk": false,
       "notes": "Official Coinbase developer portal faucet for Base Sepolia ETH and test USDC.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "optimism-superchain-faucet",
@@ -283,7 +283,7 @@
       "supportsBulk": false,
       "notes": "Official Superchain testnet faucet covering OP Sepolia and Base Sepolia.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "polygon-faucet",
@@ -303,7 +303,7 @@
       "supportsBulk": false,
       "notes": "Official Polygon Amoy POL faucet.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "bnb-official-faucet",
@@ -323,7 +323,7 @@
       "supportsBulk": false,
       "notes": "Official BNB Smart Chain testnet faucet.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "solana-official-faucet",
@@ -343,7 +343,7 @@
       "supportsBulk": false,
       "notes": "Official Solana web faucet for Devnet and Testnet SOL.",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "id": "circle-usdc-faucet",
@@ -368,7 +368,7 @@
       "supportsBulk": false,
       "notes": "Official public stablecoin faucet for testing ERC-20 / SPL USDC flows (does not dispense native gas).",
       "status": "up",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     }
   ]
 }
