@@ -20,6 +20,8 @@ A curated, daily-verified directory of active crypto testnet faucets across Ethe
 
 Chain ID `11155111` · Native token: `ETH` (8 listed)
 
+For a workshop, divide the total ETH by the number of wallets before ordering. See [Sepolia ETH bulk pricing and per-wallet examples](https://faucets.dev/buy-sepolia-eth) on faucets.dev.
+
 | Faucet | Token | Amount / Cadence | Login | Mainnet Balance | Pricing | Status |
 | :--- | :--- | :--- | :---: | :--- | :--- | :---: |
 | [Sepolia PoW Faucet](https://sepolia-faucet.pk910.de/) | ETH | 0.05–2.5 ETH (PoW) (24h) | **No** | **None** | Free | 🟢 Up |

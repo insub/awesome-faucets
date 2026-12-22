@@ -116,6 +116,10 @@ for (const chain of data.chains) {
   sections.push("");
   sections.push(`${idLabel}Native token: \`${chain.token}\` (${list.length} listed)`);
   sections.push("");
+  if (chain.id === "sepolia" && list.some((f) => f.id === "faucets-dev" && f.supportsBulk)) {
+    sections.push("For a workshop, divide the total ETH by the number of wallets before ordering. See [Sepolia ETH bulk pricing and per-wallet examples](https://faucets.dev/buy-sepolia-eth) on faucets.dev.");
+    sections.push("");
+  }
   sections.push(renderTable(list));
   sections.push("");
 }
