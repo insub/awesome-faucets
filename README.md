@@ -1,8 +1,8 @@
 # Awesome Faucets
 
-A curated, daily-verified directory of active crypto testnet faucets across Ethereum Sepolia, Ethereum Hoodi, Base Sepolia, Arbitrum Sepolia, OP Sepolia, Polygon Amoy, BNB Smart Chain Testnet, and Solana Devnet.
+A curated, daily-verified directory of active crypto testnet faucets across Ethereum Sepolia, BNB Smart Chain Testnet, Robinhood Testnet, Base Sepolia, Arbitrum Sepolia, OP Sepolia, Polygon Amoy, Ethereum Hoodi, and Solana Devnet.
 
-- **Last automated check**: `2026-12-22` (updated daily via GitHub Actions)
+- **Last automated check**: `2026-12-23` (updated daily via GitHub Actions)
 - **Interactive filter view**: [faucets.dev/directory](https://faucets.dev/directory) (filter by chain, no-login, no-mainnet-balance, and bulk support)
 - **Structured data**: [`faucets.json`](./faucets.json) (MIT licensed)
 
@@ -10,8 +10,8 @@ A curated, daily-verified directory of active crypto testnet faucets across Ethe
 
 ## Quick Picks by Constraint
 
-- **Zero mainnet ETH required** (9): [Sepolia PoW Faucet](https://sepolia-faucet.pk910.de/) · [Hoodi PoW Faucet](https://hoodi-faucet.pk910.de/) · [Google Cloud Web3 Sepolia Faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia) · [Google Cloud Web3 Hoodi Faucet](https://cloud.google.com/application/web3/faucet/ethereum/hoodi) · [Coinbase Developer Platform Faucet](https://portal.cdp.coinbase.com/products/faucet) · [Optimism Superchain Faucet](https://console.optimism.io/faucet) · [Polygon Official Faucet](https://faucet.polygon.technology/) · [Solana Official Devnet Faucet](https://faucet.solana.com/) · [Circle Testnet USDC Faucet](https://faucet.circle.com/)
-- **No account / social login** (8): [Sepolia PoW Faucet](https://sepolia-faucet.pk910.de/) · [Hoodi PoW Faucet](https://hoodi-faucet.pk910.de/) · [faucets.dev](https://faucets.dev/) · [Chainlink Faucets](https://faucets.chain.link/) · [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) · [BNB Chain Official Testnet Faucet](https://www.bnbchain.org/en/testnet-faucet) · [Solana Official Devnet Faucet](https://faucet.solana.com/) · [Circle Testnet USDC Faucet](https://faucet.circle.com/)
+- **Zero mainnet ETH required** (10): [Sepolia PoW Faucet](https://sepolia-faucet.pk910.de/) · [Hoodi PoW Faucet](https://hoodi-faucet.pk910.de/) · [Google Cloud Web3 Sepolia Faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia) · [Google Cloud Web3 Hoodi Faucet](https://cloud.google.com/application/web3/faucet/ethereum/hoodi) · [Coinbase Developer Platform Faucet](https://portal.cdp.coinbase.com/products/faucet) · [Optimism Superchain Faucet](https://console.optimism.io/faucet) · [Polygon Official Faucet](https://faucet.polygon.technology/) · [Robinhood Chain Official Testnet Faucet](https://faucet.testnet.chain.robinhood.com/) · [Solana Official Devnet Faucet](https://faucet.solana.com/) · [Circle Testnet USDC Faucet](https://faucet.circle.com/)
+- **No account / social login** (9): [Sepolia PoW Faucet](https://sepolia-faucet.pk910.de/) · [Hoodi PoW Faucet](https://hoodi-faucet.pk910.de/) · [faucets.dev](https://faucets.dev/) · [Chainlink Faucets](https://faucets.chain.link/) · [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) · [BNB Chain Official Testnet Faucet](https://www.bnbchain.org/en/testnet-faucet) · [Robinhood Chain Official Testnet Faucet](https://faucet.testnet.chain.robinhood.com/) · [Solana Official Devnet Faucet](https://faucet.solana.com/) · [Circle Testnet USDC Faucet](https://faucet.circle.com/)
 - **Bulk / 32+ Hoodi validator ETH** (1): [faucets.dev](https://faucets.dev/)
 
 ## Faucets by Network
@@ -33,16 +33,26 @@ For a workshop, divide the total ETH by the number of wallets before ordering. S
 | [Coinbase Developer Platform Faucet](https://portal.cdp.coinbase.com/products/faucet) | ETH, USDC | 0.1 ETH (24h) | Yes | **None** | Free | 🟢 Up |
 | [Circle Testnet USDC Faucet](https://faucet.circle.com/) | USDC | 20 USDC / 2h (2h) | **No** | **None** | Free | 🟢 Up |
 
-### Ethereum Hoodi
+### BNB Smart Chain Testnet
 
-Chain ID `560048` · Native token: `ETH` (4 listed)
+Chain ID `97` · Native token: `tBNB` (4 listed)
 
 | Faucet | Token | Amount / Cadence | Login | Mainnet Balance | Pricing | Status |
 | :--- | :--- | :--- | :---: | :--- | :--- | :---: |
-| [Hoodi PoW Faucet](https://hoodi-faucet.pk910.de/) | ETH | Varies (PoW) (24h) | **No** | **None** | Free | 🟢 Up |
 | [faucets.dev](https://faucets.dev/) | Native | 0.05 token free / custom bulk ($0.20/token, $2 min) (24h (free) / none (paid)) | **No** | 0.001 ETH on Ethereum/Base/Arbitrum/Optimism, 0.005 BNB on BSC, 5 POL on Polygon, or 0.1 SOL + 3 txs on Solana mainnet for free claims; none for paid bulk orders | Free + Paid bulk | 🟢 Up |
-| [Google Cloud Web3 Hoodi Faucet](https://cloud.google.com/application/web3/faucet/ethereum/hoodi) | ETH | Up to 1 ETH (24h) | Yes | **None** | Free | 🟢 Up |
+| [Chainlink Faucets](https://faucets.chain.link/) | Native + LINK | Varies by chain (24h) | **No** | Wallet connect; mainnet LINK/activity check on select chains | Free | 🟢 Up |
 | [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) | Native | Varies (12h) | **No** | Wallet connect + 0.001 ETH mainnet balance (optional X bonus) | Free | 🟢 Up |
+| [BNB Chain Official Testnet Faucet](https://www.bnbchain.org/en/testnet-faucet) | tBNB | 0.3 tBNB (24h) | **No** | 0.002 BNB on BNB Smart Chain mainnet | Free | 🟢 Up |
+
+### Robinhood Testnet
+
+Chain ID `46630` · Native token: `ETH` (3 listed)
+
+| Faucet | Token | Amount / Cadence | Login | Mainnet Balance | Pricing | Status |
+| :--- | :--- | :--- | :---: | :--- | :--- | :---: |
+| [faucets.dev](https://faucets.dev/) | Native | 0.05 token free / custom bulk ($0.20/token, $2 min) (24h (free) / none (paid)) | **No** | 0.001 ETH on Ethereum/Base/Arbitrum/Optimism, 0.005 BNB on BSC, 5 POL on Polygon, or 0.1 SOL + 3 txs on Solana mainnet for free claims; none for paid bulk orders | Free + Paid bulk | 🟢 Up |
+| [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) | Native | Varies (12h) | **No** | Wallet connect + 0.001 ETH mainnet balance (optional X bonus) | Free | 🟢 Up |
+| [Robinhood Chain Official Testnet Faucet](https://faucet.testnet.chain.robinhood.com/) | ETH + sample equities | Daily test ETH & sample stock tokens (24h) | **No** | **None** | Free | 🟢 Up |
 
 ### Base Sepolia
 
@@ -96,16 +106,16 @@ Chain ID `80002` · Native token: `POL` (6 listed)
 | [Polygon Official Faucet](https://faucet.polygon.technology/) | POL | 0.2 POL (24h) | Yes | **None** | Free | 🟢 Up |
 | [Circle Testnet USDC Faucet](https://faucet.circle.com/) | USDC | 20 USDC / 2h (2h) | **No** | **None** | Free | 🟢 Up |
 
-### BNB Smart Chain Testnet
+### Ethereum Hoodi
 
-Chain ID `97` · Native token: `tBNB` (4 listed)
+Chain ID `560048` · Native token: `ETH` (4 listed)
 
 | Faucet | Token | Amount / Cadence | Login | Mainnet Balance | Pricing | Status |
 | :--- | :--- | :--- | :---: | :--- | :--- | :---: |
+| [Hoodi PoW Faucet](https://hoodi-faucet.pk910.de/) | ETH | Varies (PoW) (24h) | **No** | **None** | Free | 🟢 Up |
 | [faucets.dev](https://faucets.dev/) | Native | 0.05 token free / custom bulk ($0.20/token, $2 min) (24h (free) / none (paid)) | **No** | 0.001 ETH on Ethereum/Base/Arbitrum/Optimism, 0.005 BNB on BSC, 5 POL on Polygon, or 0.1 SOL + 3 txs on Solana mainnet for free claims; none for paid bulk orders | Free + Paid bulk | 🟢 Up |
-| [Chainlink Faucets](https://faucets.chain.link/) | Native + LINK | Varies by chain (24h) | **No** | Wallet connect; mainnet LINK/activity check on select chains | Free | 🟢 Up |
+| [Google Cloud Web3 Hoodi Faucet](https://cloud.google.com/application/web3/faucet/ethereum/hoodi) | ETH | Up to 1 ETH (24h) | Yes | **None** | Free | 🟢 Up |
 | [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) | Native | Varies (12h) | **No** | Wallet connect + 0.001 ETH mainnet balance (optional X bonus) | Free | 🟢 Up |
-| [BNB Chain Official Testnet Faucet](https://www.bnbchain.org/en/testnet-faucet) | tBNB | 0.3 tBNB (24h) | **No** | 0.002 BNB on BNB Smart Chain mainnet | Free | 🟢 Up |
 
 ### Solana Devnet
 

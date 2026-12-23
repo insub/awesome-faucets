@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "chains": [
     {
       "id": "sepolia",
@@ -10,9 +10,16 @@
       "ecosystem": "EVM"
     },
     {
-      "id": "hoodi",
-      "name": "Ethereum Hoodi",
-      "chainId": 560048,
+      "id": "bsc-testnet",
+      "name": "BNB Smart Chain Testnet",
+      "chainId": 97,
+      "token": "tBNB",
+      "ecosystem": "EVM"
+    },
+    {
+      "id": "robinhood-testnet",
+      "name": "Robinhood Testnet",
+      "chainId": 46630,
       "token": "ETH",
       "ecosystem": "EVM"
     },
@@ -45,10 +52,10 @@
       "ecosystem": "EVM"
     },
     {
-      "id": "bsc-testnet",
-      "name": "BNB Smart Chain Testnet",
-      "chainId": 97,
-      "token": "tBNB",
+      "id": "hoodi",
+      "name": "Ethereum Hoodi",
+      "chainId": 560048,
+      "token": "ETH",
       "ecosystem": "EVM"
     },
     {
@@ -78,7 +85,7 @@
       "supportsBulk": false,
       "notes": "Mine Sepolia ETH directly in your browser. Best free option when wallets have zero mainnet ETH.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "pk910-hoodi",
@@ -98,7 +105,7 @@
       "supportsBulk": false,
       "notes": "Community proof-of-work faucet for Ethereum Hoodi validator and staking tests.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "faucets-dev",
@@ -107,12 +114,13 @@
       "url": "https://faucets.dev/",
       "chains": [
         "sepolia",
-        "hoodi",
+        "bsc-testnet",
+        "robinhood-testnet",
         "base-sepolia",
         "arbitrum-sepolia",
         "optimism-sepolia",
         "polygon-amoy",
-        "bsc-testnet",
+        "hoodi",
         "solana-devnet"
       ],
       "token": "Native",
@@ -125,7 +133,7 @@
       "supportsBulk": true,
       "notes": "No signup required. Fund up to 1,000 wallets on one network per order. Pay through Relay by wallet or exchange transfer. Maintained by the curator of this directory.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "google-cloud-sepolia",
@@ -145,7 +153,7 @@
       "supportsBulk": false,
       "notes": "Reliable daily Sepolia drip with no Ethereum mainnet balance requirement.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "google-cloud-hoodi",
@@ -165,7 +173,7 @@
       "supportsBulk": false,
       "notes": "Daily Hoodi ETH drip for contract calls and client testing.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "chainlink-faucets",
@@ -190,7 +198,7 @@
       "supportsBulk": false,
       "notes": "Multi-chain native gas and test LINK faucet maintained by Chainlink.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "alchemy-faucets",
@@ -215,7 +223,7 @@
       "supportsBulk": false,
       "notes": "High-uptime multi-chain developer faucet portal.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "quicknode-faucet",
@@ -230,6 +238,7 @@
         "optimism-sepolia",
         "polygon-amoy",
         "bsc-testnet",
+        "robinhood-testnet",
         "solana-devnet"
       ],
       "token": "Native",
@@ -242,7 +251,7 @@
       "supportsBulk": false,
       "notes": "Broad multi-chain support across EVM testnets and Solana Devnet.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "cdp-base-sepolia",
@@ -263,7 +272,7 @@
       "supportsBulk": false,
       "notes": "Official Coinbase developer portal faucet for Base Sepolia ETH and test USDC.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "optimism-superchain-faucet",
@@ -284,7 +293,7 @@
       "supportsBulk": false,
       "notes": "Official Superchain testnet faucet covering OP Sepolia and Base Sepolia.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "polygon-faucet",
@@ -304,7 +313,7 @@
       "supportsBulk": false,
       "notes": "Official Polygon Amoy POL faucet.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "bnb-official-faucet",
@@ -324,7 +333,27 @@
       "supportsBulk": false,
       "notes": "Official BNB Smart Chain testnet faucet.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
+    },
+    {
+      "id": "robinhood-official-faucet",
+      "name": "Robinhood Chain Official Testnet Faucet",
+      "provider": "Robinhood Chain",
+      "url": "https://faucet.testnet.chain.robinhood.com/",
+      "chains": [
+        "robinhood-testnet"
+      ],
+      "token": "ETH + sample equities",
+      "dailyAmount": "Daily test ETH & sample stock tokens",
+      "cooldown": "24h",
+      "requiresLogin": false,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "None (per-IP rate limit)",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Official Robinhood Chain Testnet (Chain ID 46630) faucet dispensing test ETH and sample stock tokens.",
+      "status": "up",
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "solana-official-faucet",
@@ -344,7 +373,7 @@
       "supportsBulk": false,
       "notes": "Official Solana web faucet for Devnet and Testnet SOL.",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     },
     {
       "id": "circle-usdc-faucet",
@@ -369,7 +398,7 @@
       "supportsBulk": false,
       "notes": "Official public stablecoin faucet for testing ERC-20 / SPL USDC flows (does not dispense native gas).",
       "status": "up",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-23"
     }
   ]
 }
