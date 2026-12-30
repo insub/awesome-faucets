@@ -2,7 +2,7 @@
 
 A curated, daily-verified directory of active crypto testnet faucets across Ethereum Sepolia, BNB Smart Chain Testnet, Robinhood Testnet, Base Sepolia, Arbitrum Sepolia, OP Sepolia, Polygon Amoy, Ethereum Hoodi, and Solana Devnet.
 
-- **Last automated check**: `2026-12-29` (updated daily via GitHub Actions)
+- **Last automated check**: `2026-12-30` (updated daily via GitHub Actions)
 - **Interactive filter view**: [faucets.dev/directory](https://faucets.dev/directory) (filter by chain, no-login, no-mainnet-balance, and bulk support)
 - **Structured data**: [`faucets.json`](./faucets.json) (MIT licensed)
 
@@ -10,8 +10,8 @@ A curated, daily-verified directory of active crypto testnet faucets across Ethe
 
 ## Quick Picks by Constraint
 
-- **Zero mainnet ETH required** (10): [Sepolia PoW Faucet](https://sepolia-faucet.pk910.de/) · [Hoodi PoW Faucet](https://hoodi-faucet.pk910.de/) · [Google Cloud Web3 Sepolia Faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia) · [Google Cloud Web3 Hoodi Faucet](https://cloud.google.com/application/web3/faucet/ethereum/hoodi) · [Coinbase Developer Platform Faucet](https://portal.cdp.coinbase.com/products/faucet) · [Optimism Superchain Faucet](https://console.optimism.io/faucet) · [Polygon Official Faucet](https://faucet.polygon.technology/) · [Robinhood Chain Official Testnet Faucet](https://faucet.testnet.chain.robinhood.com/) · [Solana Official Devnet Faucet](https://faucet.solana.com/) · [Circle Testnet USDC Faucet](https://faucet.circle.com/)
-- **No account / social login** (9): [Sepolia PoW Faucet](https://sepolia-faucet.pk910.de/) · [Hoodi PoW Faucet](https://hoodi-faucet.pk910.de/) · [faucets.dev](https://faucets.dev/) · [Chainlink Faucets](https://faucets.chain.link/) · [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) · [BNB Chain Official Testnet Faucet](https://www.bnbchain.org/en/testnet-faucet) · [Robinhood Chain Official Testnet Faucet](https://faucet.testnet.chain.robinhood.com/) · [Solana Official Devnet Faucet](https://faucet.solana.com/) · [Circle Testnet USDC Faucet](https://faucet.circle.com/)
+- **Zero mainnet ETH required** (11): [Sepolia PoW Faucet](https://sepolia-faucet.pk910.de/) · [Hoodi PoW Faucet](https://hoodi-faucet.pk910.de/) · [Google Cloud Web3 Sepolia Faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia) · [Google Cloud Web3 Hoodi Faucet](https://cloud.google.com/application/web3/faucet/ethereum/hoodi) · [Coinbase Developer Platform Faucet](https://portal.cdp.coinbase.com/products/faucet) · [Optimism Superchain Faucet](https://console.optimism.io/faucet) · [Polygon Official Faucet](https://faucet.polygon.technology/) · [Ink Sepolia PoW Faucet](https://faucet.inkfnd.com/) · [Robinhood Chain Official Testnet Faucet](https://faucet.testnet.chain.robinhood.com/) · [Solana Official Devnet Faucet](https://faucet.solana.com/) · [Circle Testnet USDC Faucet](https://faucet.circle.com/)
+- **No account / social login** (10): [Sepolia PoW Faucet](https://sepolia-faucet.pk910.de/) · [Hoodi PoW Faucet](https://hoodi-faucet.pk910.de/) · [faucets.dev](https://faucets.dev/) · [Chainlink Faucets](https://faucets.chain.link/) · [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) · [BNB Chain Official Testnet Faucet](https://www.bnbchain.org/en/testnet-faucet) · [Ink Sepolia PoW Faucet](https://faucet.inkfnd.com/) · [Robinhood Chain Official Testnet Faucet](https://faucet.testnet.chain.robinhood.com/) · [Solana Official Devnet Faucet](https://faucet.solana.com/) · [Circle Testnet USDC Faucet](https://faucet.circle.com/)
 - **Bulk / 32+ Hoodi validator ETH** (1): [faucets.dev](https://faucets.dev/)
 
 ## Faucets by Network
@@ -32,6 +32,18 @@ For a workshop, divide the total ETH by the number of wallets before ordering. S
 | [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) | Native | Varies (12h) | **No** | Wallet connect + 0.001 ETH mainnet balance (optional X bonus) | Free | 🟢 Up |
 | [Coinbase Developer Platform Faucet](https://portal.cdp.coinbase.com/products/faucet) | ETH, USDC | 0.1 ETH (24h) | Yes | **None** | Free | 🟢 Up |
 | [Circle Testnet USDC Faucet](https://faucet.circle.com/) | USDC | 20 USDC / 2h (2h) | **No** | **None** | Free | 🟢 Up |
+
+### Ink Sepolia
+
+Chain ID `763373` · Native token: `ETH` (5 listed)
+
+| Faucet | Token | Amount / Cadence | Login | Mainnet Balance | Pricing | Status |
+| :--- | :--- | :--- | :---: | :--- | :--- | :---: |
+| [faucets.dev](https://faucets.dev/) | Native | 0.05 token free / custom bulk ($0.20/token, $2 min) (24h (free) / none (paid)) | **No** | 0.001 ETH on Ethereum/Base/Arbitrum/Optimism, 0.005 BNB on BSC, 5 POL on Polygon, or 0.1 SOL + 3 txs on Solana mainnet for free claims; none for paid bulk orders | Free + Paid bulk | 🟢 Up |
+| [Alchemy Testnet Faucets](https://www.alchemy.com/faucets) | Native | 0.1–0.5 token (24h) | Yes | Alchemy login + 0.001 ETH mainnet balance on EVM chains | Free | 🟢 Up |
+| [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) | Native | Varies (12h) | **No** | Wallet connect + 0.001 ETH mainnet balance (optional X bonus) | Free | 🟢 Up |
+| [Optimism Superchain Faucet](https://console.optimism.io/faucet) | ETH | 0.1–1 ETH (24h) | Yes | **None** | Free | 🟢 Up |
+| [Ink Sepolia PoW Faucet](https://faucet.inkfnd.com/) | ETH | 0.0001 ETH (PoW) (None (PoW per claim)) | **No** | **None** | Free | 🟢 Up |
 
 ### BNB Smart Chain Testnet
 
@@ -65,7 +77,7 @@ Chain ID `84532` · Native token: `ETH` (7 listed)
 | [Alchemy Testnet Faucets](https://www.alchemy.com/faucets) | Native | 0.1–0.5 token (24h) | Yes | Alchemy login + 0.001 ETH mainnet balance on EVM chains | Free | 🟢 Up |
 | [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) | Native | Varies (12h) | **No** | Wallet connect + 0.001 ETH mainnet balance (optional X bonus) | Free | 🟢 Up |
 | [Coinbase Developer Platform Faucet](https://portal.cdp.coinbase.com/products/faucet) | ETH, USDC | 0.1 ETH (24h) | Yes | **None** | Free | 🟢 Up |
-| [Optimism Superchain Faucet](https://console.optimism.io/faucet) | ETH | Up to 1 ETH (24h) | Yes | **None** | Free | 🟢 Up |
+| [Optimism Superchain Faucet](https://console.optimism.io/faucet) | ETH | 0.1–1 ETH (24h) | Yes | **None** | Free | 🟢 Up |
 | [Circle Testnet USDC Faucet](https://faucet.circle.com/) | USDC | 20 USDC / 2h (2h) | **No** | **None** | Free | 🟢 Up |
 
 ### Arbitrum Sepolia
@@ -90,7 +102,7 @@ Chain ID `11155420` · Native token: `ETH` (6 listed)
 | [Chainlink Faucets](https://faucets.chain.link/) | Native + LINK | Varies by chain (24h) | **No** | Wallet connect; mainnet LINK/activity check on select chains | Free | 🟢 Up |
 | [Alchemy Testnet Faucets](https://www.alchemy.com/faucets) | Native | 0.1–0.5 token (24h) | Yes | Alchemy login + 0.001 ETH mainnet balance on EVM chains | Free | 🟢 Up |
 | [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) | Native | Varies (12h) | **No** | Wallet connect + 0.001 ETH mainnet balance (optional X bonus) | Free | 🟢 Up |
-| [Optimism Superchain Faucet](https://console.optimism.io/faucet) | ETH | Up to 1 ETH (24h) | Yes | **None** | Free | 🟢 Up |
+| [Optimism Superchain Faucet](https://console.optimism.io/faucet) | ETH | 0.1–1 ETH (24h) | Yes | **None** | Free | 🟢 Up |
 | [Circle Testnet USDC Faucet](https://faucet.circle.com/) | USDC | 20 USDC / 2h (2h) | **No** | **None** | Free | 🟢 Up |
 
 ### Polygon Amoy

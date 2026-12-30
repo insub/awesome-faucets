@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "chains": [
     {
       "id": "sepolia",
       "name": "Ethereum Sepolia",
       "chainId": 11155111,
+      "token": "ETH",
+      "ecosystem": "EVM"
+    },
+    {
+      "id": "ink-sepolia",
+      "name": "Ink Sepolia",
+      "chainId": 763373,
       "token": "ETH",
       "ecosystem": "EVM"
     },
@@ -85,7 +92,7 @@
       "supportsBulk": false,
       "notes": "Mine Sepolia ETH directly in your browser. Best free option when wallets have zero mainnet ETH.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "pk910-hoodi",
@@ -105,7 +112,7 @@
       "supportsBulk": false,
       "notes": "Community proof-of-work faucet for Ethereum Hoodi validator and staking tests.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "faucets-dev",
@@ -114,6 +121,7 @@
       "url": "https://faucets.dev/",
       "chains": [
         "sepolia",
+        "ink-sepolia",
         "bsc-testnet",
         "robinhood-testnet",
         "base-sepolia",
@@ -133,7 +141,7 @@
       "supportsBulk": true,
       "notes": "No signup required. Fund up to 1,000 wallets on one network per order. Pay through Relay by wallet or exchange transfer. Maintained by the curator of this directory.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "google-cloud-sepolia",
@@ -153,7 +161,7 @@
       "supportsBulk": false,
       "notes": "Reliable daily Sepolia drip with no Ethereum mainnet balance requirement.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "google-cloud-hoodi",
@@ -173,7 +181,7 @@
       "supportsBulk": false,
       "notes": "Daily Hoodi ETH drip for contract calls and client testing.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "chainlink-faucets",
@@ -198,7 +206,7 @@
       "supportsBulk": false,
       "notes": "Multi-chain native gas and test LINK faucet maintained by Chainlink.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "alchemy-faucets",
@@ -207,6 +215,7 @@
       "url": "https://www.alchemy.com/faucets",
       "chains": [
         "sepolia",
+        "ink-sepolia",
         "base-sepolia",
         "arbitrum-sepolia",
         "optimism-sepolia",
@@ -223,7 +232,7 @@
       "supportsBulk": false,
       "notes": "High-uptime multi-chain developer faucet portal.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "quicknode-faucet",
@@ -232,6 +241,7 @@
       "url": "https://faucet.quicknode.com/",
       "chains": [
         "sepolia",
+        "ink-sepolia",
         "hoodi",
         "base-sepolia",
         "arbitrum-sepolia",
@@ -251,7 +261,7 @@
       "supportsBulk": false,
       "notes": "Broad multi-chain support across EVM testnets and Solana Devnet.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "cdp-base-sepolia",
@@ -272,7 +282,7 @@
       "supportsBulk": false,
       "notes": "Official Coinbase developer portal faucet for Base Sepolia ETH and test USDC.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "optimism-superchain-faucet",
@@ -281,19 +291,20 @@
       "url": "https://console.optimism.io/faucet",
       "chains": [
         "optimism-sepolia",
-        "base-sepolia"
+        "base-sepolia",
+        "ink-sepolia"
       ],
       "token": "ETH",
-      "dailyAmount": "Up to 1 ETH",
+      "dailyAmount": "0.1–1 ETH",
       "cooldown": "24h",
       "requiresLogin": true,
       "requiresMainnetBalance": false,
       "mainnetBalanceDetail": "GitHub / on-chain identity check for larger drips",
       "pricing": "free",
       "supportsBulk": false,
-      "notes": "Official Superchain testnet faucet covering OP Sepolia and Base Sepolia.",
+      "notes": "Official Superchain testnet faucet covering OP Sepolia, Base Sepolia, and Ink Sepolia.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "polygon-faucet",
@@ -313,7 +324,7 @@
       "supportsBulk": false,
       "notes": "Official Polygon Amoy POL faucet.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "bnb-official-faucet",
@@ -333,7 +344,27 @@
       "supportsBulk": false,
       "notes": "Official BNB Smart Chain testnet faucet.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "id": "ink-official-faucet",
+      "name": "Ink Sepolia PoW Faucet",
+      "provider": "Ink Foundation",
+      "url": "https://faucet.inkfnd.com/",
+      "chains": [
+        "ink-sepolia"
+      ],
+      "token": "ETH",
+      "dailyAmount": "0.0001 ETH (PoW)",
+      "cooldown": "None (PoW per claim)",
+      "requiresLogin": false,
+      "requiresMainnetBalance": false,
+      "mainnetBalanceDetail": "None (~4 min browser PoW mining)",
+      "pricing": "free",
+      "supportsBulk": false,
+      "notes": "Official Ink Foundation browser proof-of-work faucet dispensing 0.0001 Ink Sepolia ETH on Chain ID 763373 with no login or mainnet balance.",
+      "status": "up",
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "robinhood-official-faucet",
@@ -353,7 +384,7 @@
       "supportsBulk": false,
       "notes": "Official Robinhood Chain Testnet (Chain ID 46630) faucet dispensing test ETH and sample stock tokens.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "solana-official-faucet",
@@ -373,7 +404,7 @@
       "supportsBulk": false,
       "notes": "Official Solana web faucet for Devnet and Testnet SOL.",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "circle-usdc-faucet",
@@ -398,7 +429,7 @@
       "supportsBulk": false,
       "notes": "Official public stablecoin faucet for testing ERC-20 / SPL USDC flows (does not dispense native gas).",
       "status": "up",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     }
   ]
 }
